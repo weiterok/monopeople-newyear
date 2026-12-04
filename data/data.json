@@ -37,7 +37,14 @@
     {
       "kind": "image",
       "imageUrl": "images/monopeople/page-06.jpg",
-      "alt": "Сторінка 6"
+      "alt": "Сторінка 6",
+      "video": {
+        "url": "video/page-06.mp4",
+        "top": 56.35,
+        "left": 7.78,
+        "width": 86.36,
+        "height": 29.6
+      }
     },
     {
       "kind": "image",
