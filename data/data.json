@@ -1,0 +1,173 @@
+{
+  "issue": {
+    "masthead": "MONOPEOPLE",
+    "subtitle": "Життя поза роботою",
+    "number": "Випуск 3",
+    "period": "Грудень 2026",
+    "tagline": "The Monobank — про життя всередині",
+    "price": ""
+  },
+  "pages": [
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-01.jpg",
+      "alt": "Сторінка 1",
+      "hard": true
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-02.jpg",
+      "alt": "Сторінка 2"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-03.jpg",
+      "alt": "Сторінка 3"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-04.jpg",
+      "alt": "Сторінка 4"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-05.jpg",
+      "alt": "Сторінка 5"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-06.jpg",
+      "alt": "Сторінка 6"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-07.jpg",
+      "alt": "Сторінка 7",
+      "video": {
+        "url": "video/page-07.mp4",
+        "top": 7.06,
+        "left": 15.39,
+        "width": 68.42,
+        "height": 85.87
+      }
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-08.jpg",
+      "alt": "Сторінка 8"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-09.jpg",
+      "alt": "Сторінка 9"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-10.jpg",
+      "alt": "Сторінка 10"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-11.jpg",
+      "alt": "Сторінка 11"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-12.jpg",
+      "alt": "Сторінка 12"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-13.jpg",
+      "alt": "Сторінка 13"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-14.jpg",
+      "alt": "Сторінка 14",
+      "video": {
+        "url": "video/page-14.mp4",
+        "top": 32.02,
+        "left": 8.84,
+        "width": 33.3,
+        "height": 37.89
+      }
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-15.jpg",
+      "alt": "Сторінка 15"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-16.jpg",
+      "alt": "Сторінка 16"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-17.jpg",
+      "alt": "Сторінка 17"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-18.jpg",
+      "alt": "Сторінка 18"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-19.jpg",
+      "alt": "Сторінка 19",
+      "video": {
+        "url": "video/page-19.mp4",
+        "top": 4.07,
+        "left": 12.83,
+        "width": 74.41,
+        "height": 93.39
+      }
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-20.jpg",
+      "alt": "Сторінка 20"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-21.jpg",
+      "alt": "Сторінка 21"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-22.jpg",
+      "alt": "Сторінка 22"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-23.jpg",
+      "alt": "Сторінка 23"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-24.jpg",
+      "alt": "Сторінка 24"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-25.jpg",
+      "alt": "Сторінка 25"
+    },
+    {
+      "kind": "image",
+      "imageUrl": "images/monopeople/page-26.jpg",
+      "alt": "Сторінка 26",
+      "overlayLink": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScdEBpEqEoKkfOQ_gpGlG8gxgev0l5DRsPiEKZqc10HvY9GFQ/viewform?pli=1&pli=1",
+        "label": "Заповнюй форму!",
+        "top": 85.7,
+        "left": 24.4,
+        "width": 56.2,
+        "height": 7.6
+      },
+      "hard": true
+    }
+  ]
+}
