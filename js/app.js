@@ -379,7 +379,7 @@
     let soundPlayedForThisFlip = false;
 
     function attachHandlers() {
-      document.querySelectorAll('#book .image-video').forEach((box) => {
+      document.querySelectorAll('#book .page').forEach((pageEl, pageIdx) => pageEl.querySelectorAll('.image-video').forEach((box) => {
         ['mousedown', 'touchstart', 'pointerdown'].forEach((ev) =>
           box.addEventListener(ev, (e) => e.stopPropagation()));
         const btn = box.querySelector('.image-video__play');
@@ -391,11 +391,13 @@
           v.autoplay = true;
           box.appendChild(v);
           btn.hidden = true;
+          mpTrack.video(pageIdx + 1);
         });
-      });
+      }));
       pageFlip.on('flip', () => {
         document.querySelectorAll('#book .image-video video').forEach((v) => v.pause());
         updateIndicator();
+        trackPages();
         if (!soundPlayedForThisFlip) playFlipSound();
         soundPlayedForThisFlip = false;
       });
@@ -428,6 +430,14 @@
       attachHandlers();
       if (startIndex) pageFlip.turnToPage(startIndex);
       updateIndicator();
+      trackPages();
+    }
+
+    // 1-based numbers of the pages on screen: the cover alone, then two-page spreads
+    function trackPages() {
+      const i = pageFlip.getCurrentPageIndex(), n = pageFlip.getPageCount();
+      const both = pageFlip.getOrientation() === 'landscape' && i > 0 && i + 1 < n;
+      mpTrack.pages(both ? [i + 1, i + 2] : [i + 1]);
     }
 
     const indicator = document.getElementById('pageIndicator');
@@ -440,6 +450,7 @@
       indicator.textContent = `${pageFlip.getCurrentPageIndex() + 1} / ${pageFlip.getPageCount()}`;
     }
 
+    mpTrack.open(+document.documentElement.dataset.issue || 3);
     createPageFlip(Math.max(0, (parseInt(new URLSearchParams(location.search).get('page'), 10) || 1) - 1));
 
     let resizeTimer = null;
